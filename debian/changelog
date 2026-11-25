@@ -1,3 +1,9 @@
+dtk6declarative (6.0.48-gxde2) UNRELEASED; urgency=medium
+
+  * 修复在 Qt 6.12.1 下无法编译的问题
+
+ -- CharOfString <root@charofstring.cc>  Wed, 25 Nov 2026 05:51:46 -0600
+
 dtk6declarative (6.0.48-gxde1) UNRELEASED; urgency=medium
 
   * 修复i386构建问题

@@ -1,7 +1,7 @@
 # Maintainer: zccrs <zhangjide@deepin.org>
 pkgname=gxde-dtk6declarative
 pkgver=6.0.48
-pkgrel=1
+pkgrel=2
 pkgdesc='Deepin Toolkit, declarative module for DDE look and feel'
 arch=('x86_64' 'aarch64')
 url="https://github.com/GXDE-OS/dtk6declarative"
