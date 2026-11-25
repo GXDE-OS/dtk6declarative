@@ -14,6 +14,15 @@
 DGUI_USE_NAMESPACE
 DQUICK_BEGIN_NAMESPACE
 
+#if QT_VERSION >= QT_VERSION_CHECK(6, 12, 1)
+bool DQuickIconImagePrivate::updateDevicePixelRatio(qreal targetDevicePixelRatio, bool scalable)
+{
+    // 图标总是按目标缩放比例生成，与图片格式是否可缩放无关
+    Q_UNUSED(scalable);
+    return updateDevicePixelRatio(targetDevicePixelRatio);
+}
+#endif
+
 bool DQuickIconImagePrivate::updateDevicePixelRatio(qreal targetDevicePixelRatio)
 {
 #if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)

@@ -28,7 +28,13 @@ public:
     DQuickIconImage::Mode getIconMode() const;
 
     qreal calculateDevicePixelRatio() const;
+#if QT_VERSION >= QT_VERSION_CHECK(6, 12, 1)
+    // Qt 6.12.1 起基类虚函数增加了 scalable 参数
+    bool updateDevicePixelRatio(qreal targetDevicePixelRatio, bool scalable) override;
+    bool updateDevicePixelRatio(qreal targetDevicePixelRatio);
+#else
     bool updateDevicePixelRatio(qreal targetDevicePixelRatio) override;
+#endif
 
     void updateBase64Image();
 
